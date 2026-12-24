@@ -1,0 +1,53 @@
+[
+    {
+        "title": "Image restoration",
+        "tags": [
+            "Computer vision",
+            "Image restoration"
+        ],
+        "link": "#",
+        "summary": "Restores degraded historical photos and fills missing regions.",
+        "role": "Implemented the VAE model and built the Gradio demo.",
+        "tech": "VAE, Pix2Pix, U-Net, Gradio",
+        "result": "Restored degraded photos and reconstructed missing areas.",
+        "images": [
+            [
+                "restore-cover",
+                "IMAGE 3: cover"
+            ],
+            [
+                "restore-pipeline",
+                "IMAGE 4: pipeline diagram"
+            ],
+            [
+                "restore-results",
+                "IMAGE 5: sample results"
+            ]
+        ]
+    },
+    {
+        "title": "Music recommendation system",
+        "tags": [
+            "Recommendation"
+        ],
+        "link": "#",
+        "summary": "Session-based and collaborative filtering recommendations.",
+        "role": "Developed the system with deep learning and collaborative filtering.",
+        "tech": "AutoEncoder, VAE, GRU, SASRec, FastAPI, React, Express, MySQL",
+        "result": "Hit@10 of 0.1510 on the Now Playing dataset with session-based algorithms.",
+        "images": [
+            [
+                "music-cover",
+                "IMAGE 6: app screenshot"
+            ],
+            [
+                "music-model",
+                "IMAGE 7: model diagram"
+            ],
+            [
+                "music-results",
+                "IMAGE 8: metrics table"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet"  href="./style.css"></link>
+<title>Tran Minh Hao, AI/ML Engineer</title>
+
+</head>
+<body>
+<main>
+<header>
+  <div class="hero">
+    <div>
+      <h1>Tran Minh <span>Hao</span></h1>
+      <p class="job">AI/ML Engineer, computer vision</p>
+    </div>
+  </div>
+  <div class="grid">
+    <section class="card">
+      <h3>About me</h3>
+      <p>I am a computer science student at PTIT with two AI engineering internships. I work on face recognition, OCR and model deployment, and I enjoy turning research papers into working demos.</p>
+    </section>
+    <section class="card">
+      <h3>Contact info</h3>
+      <p><b>Email:</b> <a href="mailto:minhhaotran16102004@gmail.com">minhhaotran16102004@gmail.com</a></p>
+      <p><b>Location:</b> Ecopark, Hung Yen, Vietnam</p>
+      <p><b>GitHub:</b> <a href="https://github.com/minhhao0">Minhhao0</a><!-- REPLACE --></p>
+    </section>
+  </div>
+  <div id="compare">
+    <div class="ph">IMAGE 1: damaged photo<br>images/before.jpg<img src="images/before.jpg" alt="Damaged photo" onerror="this.remove()"></div>
+    <div id="after"><div class="ph">IMAGE 2: restored photo<br>images/after.jpg<img src="images/after.png" alt="Restored photo" onerror="this.remove()"></div></div>
+  </div>
+  <input type="range" id="slide" value="50" aria-label="Compare before and after">
+</header>
+
+<h2>Projects</h2>
+<div class="row" id="tabs"></div>
+<div class="grid" id="projects"></div>
+
+<h2>Skills</h2>
+<div class="grid">
+<article class="card"><h3>Computer vision and deep learning</h3><p>CNN, LSTM, Transformers, PyTorch, TensorFlow, TensorFlow Lite, ONNX, OpenCV, PaddleOCR, Tesseract, YOLO</p></article>
+<article class="card"><h3>Machine learning</h3><p>Linear regression, KMeans, NLP, applying research papers</p></article>
+<article class="card"><h3>Programming</h3><p>Python, C++, JavaScript, Git, GitHub</p></article>
+<article class="card"><h3>Web and data</h3><p>FastAPI, React.js, React Native, ExpressJS, MySQL, MongoDB</p></article>
+</div>
+
+<h2>Experience</h2>
+<div class="grid">
+<article class="card"><div class="ph">IMAGE 9: logo or team photo<br>images/fpt.jpg<img src="images/fpt.jpg" alt="AI Engineer Intern, FPT Software" onerror="this.remove()"></div><h3>AI Engineer Intern, FPT Software</h3><p class="mute">June to July 2026</p><p>Worked on OCR with PaddleOCR and Tesseract, used YOLO, prepared training data and built demo sites with React and FastAPI.</p></article>
+<article class="card"><div class="ph">IMAGE 10: logo or team photo<br>images/tas.jpg<img src="images/tas.jpg" alt="AI Engineer Intern, Technical Application Solutions Vietnam" onerror="this.remove()"></div><h3>AI Engineer Intern, Technical Application Solutions Vietnam</h3><p class="mute">February to May 2026</p><p>Developed face recognition and liveness detection solutions, fine-tuned PyTorch classifiers, ran ONNX inference with OpenCV and wrote basic Qt demos in C++.</p></article>
+</div>
+
+<h2>Education and certificates</h2>
+<div class="grid">
+<article class="card"><div class="ph">IMAGE 11: school logo or campus<br>images/ptit.jpg<img src="images/ptit.png" alt="Posts and Telecommunications Institute of Technology" onerror="this.remove()"></div><h3>Posts and Telecommunications Institute of Technology</h3><p>Computer Science, 2022 to 2027, GPA 3.0/4.0</p></article>
+<article class="card"><div class="ph">IMAGE 12: certificate<br>images/toeic.jpg<img src="images/toiec.webp" alt="TOEIC 875" onerror="this.remove()"></div><h3>TOEIC 875</h3><p>Listening and Reading</p></article>
+<article class="card"><div class="ph">IMAGE 13: certificate<br>images/kaggle.jpg<img src="images/kaggle.png" alt="Kaggle courses" onerror="this.remove()"></div><h3>Kaggle courses</h3><p>Course completion certificates</p></article>
+</div>
+
+</main>
+<dialog id="detail"></dialog>
+
+<script src="./script.js">
+</script>
+</body>
+</html>
